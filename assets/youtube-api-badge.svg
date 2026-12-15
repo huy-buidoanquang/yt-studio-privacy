@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="44" viewBox="0 0 310 44" role="img" aria-label="Developed with YouTube API Services">
+  <rect width="310" height="44" rx="8" fill="#0f172a"/>
+  <rect x="0.75" y="0.75" width="308.5" height="42.5" rx="7.25" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <rect x="14" y="11" width="32" height="22" rx="6" fill="#ff0000"/>
+  <polygon points="27,16.5 27,27.5 36.5,22" fill="#ffffff"/>
+  <text x="58" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#cbd5e1" letter-spacing="0.4">DEVELOPED WITH</text>
+  <text x="58" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">YouTube API Services</text>
+</svg>
